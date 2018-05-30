@@ -100,7 +100,7 @@ to launch the vnc server.
 Now, you can connect your server with vncclient with the IP address provided from AWS.
 
 The screen should like:
-
+![](https://ibb.co/e9aEsd)
 
 However, if your screen shows all grey, don't worry.
 Add following command:
